@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laty Styles - Elevate Your Style</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo">LATY STYLES</a>
+            <!-- <ul class="nav-links">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#gallery">GALLERY</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul> -->
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>LATY STYLES</h1>
+            <p>Steal the Spotlight, Elevate Your Style</p>
+            <a href="#gallery" class="cta-button">Explore</a>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title">OUR COLLECTION</h2>
+        
+        <div class="slideshow-container">
+            <div class="slide active">
+                <img src="assets/image1.jpg" alt="Elegant Gown">
+                <div class="slide-caption">
+                    <h3>ELEGANT GOWNS</h3>
+                    <p>Timeless sophistication for your special moments</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="assets/image3.jpg" alt="Ankara Fashion">
+                <div class="slide-caption">
+                    <h3>ANKARA COLLECTION</h3>
+                    <p>Bold patterns and contemporary African design</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="assets/image4.jpg" alt="Bridal">
+                <div class="slide-caption">
+                    <h3>BRIDAL COLLECTION</h3>
+                    <p>Your perfect day deserves perfection</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="assets/image5.jpg" alt="Custom Design">
+                <div class="slide-caption">
+                    <h3>BESPOKE TAILORING</h3>
+                    <p>Made to measure perfection</p>
+                </div>
+            </div>
+
+            <div class="nav-arrows">
+                <div class="arrow" onclick="changeSlide(-1)">←</div>
+                <div class="arrow" onclick="changeSlide(1)">→</div>
+            </div>
+        </div>
+
+        <div class="dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2 class="section-title">OUR SERVICES</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="assets/image6.jpg" alt="Gowns">
+                </div>
+                <div class="service-content">
+                    <h3>GOWNS</h3>
+                    <p>Evening wear and statement pieces crafted with precision and attention to detail for your most memorable occasions.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="assets/image5.jpg" alt="Ankara">
+                </div>
+                <div class="service-content">
+                    <h3>ANKARA WEARS</h3>
+                    <p>Contemporary interpretations of traditional African prints for the modern woman who celebrates her heritage.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="assets/image7.jpg" alt="Skirts">
+                </div>
+                <div class="service-content">
+                    <h3>SKIRTS & BLOUSES</h3>
+                    <p>Versatile pieces that seamlessly blend style and sophistication for everyday elegance.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="assets/image4.jpg" alt="Custom">
+                </div>
+                <div class="service-content">
+                    <h3>CUSTOM TAILORING</h3>
+                    <p>Bespoke designs tailored to your exact specifications and measurements for a perfect fit.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="assets/image3.jpg" alt="Bridal">
+                </div>
+                <div class="service-content">
+                    <h3>BRIDAL WEAR</h3>
+                    <p>Exquisite bridal collections designed to make your wedding day as special as your love story.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <img src="assets/image1.jpg" alt="Consultation">
+                </div>
+                <div class="service-content">
+                    <h3>CONSULTATION</h3>
+                    <p>Personal styling sessions to help you discover your signature style and perfect wardrobe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">ABOUT LATY STYLES</h2>
+        <p>Laty Styles represents the intersection of traditional African craftsmanship and contemporary fashion design. Each piece is meticulously crafted to celebrate individuality while honoring timeless elegance.</p>
+        <p>Based in Zaria and Okene, we serve clients nationwide with dedication to quality, attention to detail, and commitment to exceptional service that transforms your vision into reality.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-content">
+            <h2 class="section-title" style="color: white;">GET IN TOUCH</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <h4>WHATSAPP</h4>
+                    <p>090 3314 7182</p>
+                    <a href="https://wa.me/23409033147182" class="links" target="_blank">Whatsapp</a>
+                </div>
+                <div class="contact-item">
+                    <h4>Call</h4>
+                    <p>090 3314 7182</p>
+                    <a href="" class="links">Call</a>
+                </div>
+                <div class="contact-item">
+                    <h4>FACEBOOK</h4>
+                    <p>Laty Styles</p>
+                    <a href="https://www.facebook.com" target="_blank" class="links">Facebok</a>
+                </div>
+            </div>
+            <div class="delivery">
+                <p>This website was made by <a href="https://wa.me/2349025948400"><b>Mukhiteee</b></a> | Need a website? Let's talk</p>
+                <p>© 2025 LATY STYLES — ALL RIGHTS RESERVED</p>
+            </div>
+        </div>
+    </section>
+
+<!--    <footer>
+        <p>© 2025 LATY STYLES — ALL RIGHTS RESERVED</p>
+    </footer>
+-->
+    <script>
+        let idx = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+
+        function showSlide(n) {
+            slides.forEach(s => s.classList.remove('active'));
+            dots.forEach(d => d.classList.remove('active'));
+            
+            if (n >= slides.length) idx = 0;
+            if (n < 0) idx = slides.length - 1;
+            
+            slides[idx].classList.add('active');
+            dots[idx].classList.add('active');
+        }
+
+        function changeSlide(n) {
+            idx += n;
+            showSlide(idx);
+        }
+
+        function currentSlide(n) {
+            idx = n;
+            showSlide(idx);
+        }
+
+        setInterval(() => {
+            idx++;
+            showSlide(idx);
+        }, 5000);
+
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', function (e) {
+                e.preventDefault();
+                const t = document.querySelector(this.getAttribute('href'));
+                if (t) t.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
